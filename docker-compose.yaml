@@ -1,0 +1,11 @@
+
+services:
+  texttosql:
+    build: 
+      context : .
+      dockerfile: Dockerfile
+    container_name: texttosql
+    ports:
+      - "6060:6060"
+
+ 

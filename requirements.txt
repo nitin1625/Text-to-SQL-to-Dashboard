@@ -1,0 +1,14 @@
+agno
+fastapi[standard]
+google-genai
+chromadb
+chonkie[st]
+fastembed
+uvicorn[standard]
+pydantic
+PyJWT
+sqlalchemy
+openai
+psycopg2
+pandas>=2.2 
+ydata-profiling

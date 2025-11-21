@@ -1,0 +1,9 @@
+test.py
+.env
+venv/
+database/
+Dockerfile
+chroma_db/
+query_cache.json
+agent_session.db
+__pycache__/

@@ -1,0 +1,9 @@
+venv/
+database/
+.env 
+test.py
+chat/
+chroma_db/
+query_cache.json
+agent_session.db
+__pycache__/
